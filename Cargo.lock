@@ -1812,6 +1812,7 @@ dependencies = [
  "craft-aaf",
  "craft-aep",
  "craft-affinity",
+ "craft-agent",
  "craft-ai",
  "craft-ai-core",
  "craft-android-res",
@@ -2002,6 +2003,7 @@ dependencies = [
  "craft-review",
  "craft-rtf",
  "craft-sbs",
+ "craft-scanner",
  "craft-scopes",
  "craft-score",
  "craft-scraft-format",
@@ -2092,6 +2094,22 @@ dependencies = [
  "image",
  "proptest",
  "ruzstd",
+]
+
+[[package]]
+name = "craft-agent"
+version = "0.1.0"
+dependencies = [
+ "base64 0.23.1",
+ "craft-jsonrpc",
+ "craft-mcp",
+ "craft-theme",
+ "craft-ui",
+ "egui",
+ "getrandom 0.4.3",
+ "log",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
@@ -4541,6 +4559,23 @@ dependencies = [
  "roxmltree 0.21.2",
  "sha2 0.10.9",
  "thiserror 2.0.21",
+]
+
+[[package]]
+name = "craft-scanner"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "craft-testkit",
+ "nix 0.32.0",
+ "roxmltree 0.21.2",
+ "rustix 1.1.6",
+ "socket2",
+ "tempfile",
+ "ureq",
+ "url",
+ "windows",
+ "windows-future",
 ]
 
 [[package]]
@@ -9180,9 +9215,9 @@ checksum = "7a79a3332a6609480d7d0c9eab957bca6b455b91bb84e66d19f5ff66294b85b8"
 
 [[package]]
 name = "libc"
-version = "0.2.190"
+version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce5d3ddc6d3fa000eb1536d85e147bfe31aacaba692ed6a876f95cb7c855be78"
+checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "libdbus-sys"
@@ -9750,6 +9785,7 @@ dependencies = [
  "cfg-if",
  "cfg_aliases",
  "libc",
+ "memoffset",
 ]
 
 [[package]]
