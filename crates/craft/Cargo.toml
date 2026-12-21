@@ -261,6 +261,7 @@ craft-trace = { workspace = true, optional = true }
 craft-asr = { workspace = true, optional = true }
 craft-nest = { workspace = true, optional = true }
 craft-naming = { workspace = true, optional = true }
+craft-scanner = { workspace = true, optional = true }
 craft-preview-policy = { workspace = true, optional = true }
 craft-font-features = { workspace = true, optional = true }
 craft-insv = { workspace = true, optional = true }
@@ -268,6 +269,7 @@ craft-objects = { workspace = true, optional = true }
 craft-font-info = { workspace = true, optional = true }
 craft-publish = { workspace = true, optional = true }
 craft-machine = { workspace = true, optional = true }
+craft-agent = { workspace = true, optional = true }
 craft-font-cff2 = { workspace = true, optional = true }
 craft-font-cmap = { workspace = true, optional = true }
 craft-font-color = { workspace = true, optional = true }
@@ -276,6 +278,7 @@ craft-font-color = { workspace = true, optional = true }
 ui = [
     "dep:craft-ui",
     "dep:egui",
+    "craft-agent?/ui",
     "craft-audio?/ui",
     "craft-automation?/ui",
     "craft-browse?/ui",
@@ -344,6 +347,8 @@ aep = ["dep:craft-aep"]
 
 affinity = ["dep:craft-affinity"]
 affinity-synth = ["affinity", "craft-affinity/synth"]
+
+agent = ["dep:craft-agent"]
 
 ai = ["dep:craft-ai"]
 ai-local = ["ai", "craft-ai/local"]
@@ -951,6 +956,9 @@ rtf-doc = ["rtf", "craft-rtf/doc"]
 rtf-outlook = ["rtf", "craft-rtf/outlook"]
 
 sbs = ["dep:craft-sbs"]
+
+scanner = ["dep:craft-scanner"]
+scanner-route-tests = ["scanner", "craft-scanner/route-tests"]
 
 scopes = ["dep:craft-scopes"]
 scopes-gpu = ["scopes", "craft-scopes/gpu"]

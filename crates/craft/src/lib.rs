@@ -12,6 +12,8 @@ pub use craft_aaf as aaf;
 pub use craft_aep as aep;
 #[cfg(feature = "affinity")]
 pub use craft_affinity as affinity;
+#[cfg(feature = "agent")]
+pub use craft_agent as agent;
 #[cfg(feature = "ai")]
 pub use craft_ai as ai;
 #[cfg(feature = "ai-core")]
@@ -389,6 +391,8 @@ pub use craft_review as review;
 pub use craft_rtf as rtf;
 #[cfg(feature = "sbs")]
 pub use craft_sbs as sbs;
+#[cfg(feature = "scanner")]
+pub use craft_scanner as scanner;
 #[cfg(feature = "scopes")]
 pub use craft_scopes as scopes;
 #[cfg(feature = "score")]
